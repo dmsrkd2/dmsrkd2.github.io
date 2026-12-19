@@ -1,0 +1,20 @@
+---
+body-classes: plain-page
+pagetitle: "Notes"
+listing:
+  id: notes-list
+  contents: notes
+  sort: "date desc"
+  template: _templates/notes-listing.ejs
+  date-format: "YYYY.MM.DD"
+  fields: [date, title, description]
+---
+
+::: {.notes-header}
+# Notes
+
+-
+:::
+
+::: {#notes-list}
+:::

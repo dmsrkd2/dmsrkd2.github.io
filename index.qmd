@@ -1,0 +1,74 @@
+---
+body-classes: plain-page
+pagetitle: "Eunkang Bu"
+lang: en
+---
+
+::: {.hero}
+::: {.hero-text}
+[Eunkang Bu]{.hero-name}
+
+::: {.hero-affil}
+<!-- School logo: put the file in assets/ and uncomment the next line -->
+<!-- ![](assets/logo.png) -->
+Undergraduate, Computer Science and Engineering, Konkuk University
+:::
+
+::: {.hero-bio}
+[Write a short introduction here.]
+:::
+
+::: {.hero-links}
+[Email](mailto:dmsrkd2@konkuk.ac.kr)
+[GitHub](https://github.com/dmsrkd2)
+:::
+:::
+
+::: {.hero-photo}
+<!-- Photo: put the file in assets/ and uncomment the next line -->
+<!-- ![](assets/photo.jpg) -->
+:::
+:::
+
+::: {.section-label}
+## News
+
+::: {.dated}
+<!-- One line per item. Copy and edit:
+[2026.12]{.date} Text of the news item.
+-->
+:::
+:::
+
+::: {.section-label}
+## Research and projects
+
+<!-- One block per project. Copy and edit:
+
+::: {.project}
+::: {.project-fig}
+![](assets/project-figure.png)
+:::
+::: {.project-body}
+### Project title
+[Authors or context, e.g. Dream Semester project, Konkuk University, Fall 2026]{.meta}
+
+One or two sentences on what you did and what you found.
+
+[[code](https://github.com/dmsrkd2/REPO) [paper](https://arxiv.org/abs/XXXX)]{.project-links}
+:::
+:::
+
+-->
+:::
+
+::: {.section-label}
+## Education
+
+::: {.dated}
+[2022 to 2028]{.date} B.S. in Computer Science and Engineering, Konkuk University (expected Feb 2028)
+:::
+:::
+
+::: {.page-bottom}
+:::

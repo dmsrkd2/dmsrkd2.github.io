@@ -1,0 +1,12 @@
+<% if (items.length === 0) { %>
+<p class="notes-empty">아직 글이 없습니다.</p>
+<% } %>
+<% for (const item of items) { %>
+<article class="note-row" <%= metadataAttrs(item) %>>
+<span class="note-date"><%= item.date %></span>
+<div>
+<a class="note-title" href="<%- item.path %>"><%= item.title %></a>
+<% if (item.description) { %><p class="note-desc"><%= item.description %></p><% } %>
+</div>
+</article>
+<% } %>

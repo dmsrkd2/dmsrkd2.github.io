@@ -1,0 +1,10 @@
+reference-location: margin
+citation-location: margin
+date-format: "YYYY.MM.DD"
+format:
+  html:
+    grid:
+      sidebar-width: 0px
+      body-width: 600px
+      margin-width: 200px
+      gutter-width: 1.5rem

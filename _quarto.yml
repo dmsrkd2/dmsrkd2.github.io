@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Eunkang Bu"
+  site-url: https://dmsrkd2.github.io
+  search: false
+  navbar:
+    title: "Eunkang Bu"
+    right:
+      - text: About
+        href: index.qmd
+      - text: Notes
+        href: notes.qmd
+
+format:
+  html:
+    theme: [default, theme.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    lang: ko
+    grid:
+      sidebar-width: 0px
+      body-width: 770px
+      margin-width: 0px
+      gutter-width: 0px
